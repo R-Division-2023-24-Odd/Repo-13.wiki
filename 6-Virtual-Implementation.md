@@ -1,6 +1,6 @@
 6.1
 
-2D Diagrams
+# 2D Diagrams
 
 6.1.1 BASE
 
@@ -53,7 +53,15 @@
 
 
 
+
+
 6.1.8 CLAMP
+
+
+
+
+
+# 3D DIAGRAMS
 
 
 
