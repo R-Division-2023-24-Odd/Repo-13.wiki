@@ -1,6 +1,4 @@
-6.1
-
-# 2D Diagrams
+# 6.1 2D Diagrams
 
 6.1.1 BASE
 
@@ -103,6 +101,36 @@
 
 
 ### TOP VIEW
+
+
+
+### 6.3 CIRCUIT DIAGRAM 
+
+### 6.3.1 ARDUINO 
+![WhatsApp Image 2023-11-28 at 23 11 48_426d699b](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/55399814-f775-4850-8504-9ec292911372)
+
+### 6.3.2 ARDUINO WITH STEPPAR MOTOR
+![WhatsApp Image 2023-11-21 at 20 27 46_0a14a877](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/fe41da1c-d873-4c87-ac1b-9747a3047736)
+
+### 6.3.3 ARDUINO WITH SERVO MOTOR
+![WhatsApp Image 2023-11-21 at 20 26 25_d015234f](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/b1cf5248-a5f9-42a1-b3df-1c099a421c11)
+
+### 6.3.4 ARDUINO WITH COLOR SENSOR 
+![WhatsApp Image 2023-11-21 at 20 28 48_3bb4d43c](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/a3d233ec-060d-4d48-9321-3d5cc2964d64)
+
+### FULL CIRCUIT
+![WhatsApp Image 2023-11-21 at 20 21 18_199da1ff](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/cf4b1f0c-ed48-4818-8e1c-22d1bd4c150f)
+
+### 6.4 FLOW CHART
+
+### 6.4.1 HOLDING UNIT
+
+### 6.4.2 ROTATING UNIT
+
+### 6.4.3 INDICATION UNIT 
+
+### COMPLETE FLOW CHART
+
 
 
 
