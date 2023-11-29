@@ -1,17 +1,6 @@
 # 6.1 2D Diagrams
 
-6.1.1 BASE
-
-![WhatsApp Image 2023-11-29 at 09 02 24_668feaae](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/202b8c5a-e6d7-4cf1-ab4b-bb47436f3674)
-
-
-
-
-
-
-
-6.1.2 ALUMINIUM FOIL
-![WhatsApp Image 2023-11-29 at 09 02 26_738255a9](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/58a28141-2410-46d6-85ef-ca857d941e4f)
+### 6.1.1 BASE
 
 
 
@@ -20,50 +9,60 @@
 
 
 
-6.1.3 CIRCULAR DISC
-
-
-![WhatsApp Image 2023-11-29 at 09 02 26_3d75cfd4](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/22b16d5f-fe9a-4a44-b80c-2db334142d8d)
-
-
-
-
-
-6.1.4 SLIDER
-![WhatsApp Image 2023-11-29 at 09 02 26_9f675ef3](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/fba1377e-e16e-42bb-b15c-8cf6403b4128)
+### 6.1.2 ALUMINIUM FOIL
 
 
 
 
 
 
-6.1.5 STORING
 
-
-![WhatsApp Image 2023-11-29 at 09 02 26_d42a201f](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/fe6dd237-0127-48a4-9a17-8577a1299bdb)
-
-
-
-6.1.6 ROTATING CIRCULAR PART
+### 6.1.3 CIRCULAR DISC
 
 
 
 
-![WhatsApp Image 2023-11-29 at 09 02 26_41f766cb](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/33649cc0-8163-4298-a2a2-5e32a784e4d6)
-
-
-6.1.7 HOLDER
 
 
 
-![WhatsApp Image 2023-11-29 at 09 02 26_79d5c368](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/abec3305-18dd-4bc8-bd2e-66fbadaa7ba8)
+### 6.1.4 SLIDER
 
 
 
 
-6.1.8 CLAMP
 
-![WhatsApp Image 2023-11-29 at 09 02 26_da2fb5ab](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/a1535f84-6740-450c-94f2-2799e40f684f)
+
+### 6.1.5 STORING
+
+
+
+
+
+### 6.1.6 ROTATING CIRCULAR PART
+
+
+
+
+
+
+### 6.1.7 HOLDER
+
+
+
+
+
+
+
+### 6.1.8 CLAMP
+
+
+### 6.1.9 SUPPORTING STAND 
+
+
+### 6.1.10 B0X
+
+
+
 
 
 
