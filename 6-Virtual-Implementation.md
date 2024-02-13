@@ -162,7 +162,7 @@
 
 ![WhatsApp Image 2023-11-29 at 09 32 45_8f10eda1](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/09c78f4e-2956-4841-b366-1983dc41430b)
   
-#6.5 MOTOR SIZING AND ADPATER SELECTION  
+# 6.5 MOTOR SIZING AND ADPATER SELECTION  
 
 ![WhatsApp Image 2024-02-13 at 10 40 00_441cee41](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/037c70f8-1e48-4abb-a655-6e0ba1079141)
 
