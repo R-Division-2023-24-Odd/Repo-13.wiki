@@ -166,7 +166,10 @@
 
 ![WhatsApp Image 2024-02-13 at 10 40 00_441cee41](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/037c70f8-1e48-4abb-a655-6e0ba1079141)
 
-#BILL OF MATERIALS
+![WhatsApp Image 2024-02-13 at 10 39 59_84d2dae9](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/74468b86-bef8-46b0-88b6-81f0e213b9a0)
+
+
+# 6.6 BILL OF MATERIALS
 
 
 
