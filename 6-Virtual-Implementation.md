@@ -126,7 +126,7 @@
 
 
 
-### 6.3 CIRCUIT DIAGRAM 
+#6.3 CIRCUIT DIAGRAM 
 
 ### 6.3.1 ARDUINO 
 ![WhatsApp Image 2023-11-28 at 23 11 48_426d699b](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/55399814-f775-4850-8504-9ec292911372)
@@ -143,7 +143,7 @@
 ### FULL CIRCUIT
 ![WhatsApp Image 2023-11-21 at 20 21 18_199da1ff](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/cf4b1f0c-ed48-4818-8e1c-22d1bd4c150f)
 
-### 6.4 FLOW CHART
+# 6.4 FLOW CHART
 
 ### 6.4.1 HOLDING UNIT
 ![WhatsApp Image 2023-11-10 at 11 50 48_e3925be7](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/985ea679-8e9a-4118-86da-f71f2b31a4ca)
@@ -161,7 +161,12 @@
 
 
 ![WhatsApp Image 2023-11-29 at 09 32 45_8f10eda1](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/09c78f4e-2956-4841-b366-1983dc41430b)
+  
+#6.5 MOTOR SIZING AND ADPATER SELECTION  
 
+![WhatsApp Image 2024-02-13 at 10 40 00_441cee41](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/037c70f8-1e48-4abb-a655-6e0ba1079141)
+
+#BILL OF MATERIALS
 
 
 
