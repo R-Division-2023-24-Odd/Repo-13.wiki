@@ -40,3 +40,7 @@ Acrylic sheet =1200
 Nylon rod =1140
 
 Steel = 7750
+
+### Embodied energy of course project
+
+![WhatsApp Image 2024-02-14 at 11 19 09_59fde73c](https://github.com/R-Division-2023-24-Odd/Repo-13/assets/146435963/29085690-d7ce-44ba-a0fc-e910a808a5b9)
